@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-11-28***
+*Generated on: **2026-12-01***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **HEROMOTOCO** | Hero MotoCorp Limited | 100/100 | `WAIT` | INR 5789.00 | INR 5509.50 | INR 6487.75 | 1:2.5 | 0 | INR 0.00 |
-| **CIPLA** | Cipla Limited | 98/100 | `WAIT` | INR 1450.00 | INR 1394.97 | INR 1587.57 | 1:2.5 | 0 | INR 0.00 |
-| **BALAJITELE** | Balaji Telefilms Limited | 98/100 | `WAIT` | INR 101.41 | INR 89.80 | INR 130.43 | 1:2.5 | 0 | INR 0.00 |
-| **METROPOLIS** | Metropolis Healthcare Limited | 98/100 | `WAIT` | INR 580.30 | INR 543.44 | INR 672.46 | 1:2.5 | 0 | INR 0.00 |
-| **LAURUSLABS** | Laurus Labs Limited | 98/100 | `WAIT` | INR 2505.00 | INR 2335.50 | INR 2928.74 | 1:2.5 | 0 | INR 0.00 |
+| **IGL** | Indraprastha Gas Limited | 98/100 | `WAIT` | INR 153.12 | INR 144.98 | INR 173.46 | 1:2.5 | 0 | INR 0.00 |
+| **BHARATSE** | Bharat Seats Limited | 98/100 | `BUY` | INR 221.50 | INR 207.17 | INR 257.33 | 1:2.5 | 0 | INR 0.00 |
+| **AKUMS** | AKUMS | 98/100 | `WAIT` | INR 771.95 | INR 719.62 | INR 902.77 | 1:2.5 | 0 | INR 0.00 |
+| **JYOTICNC** | Jyoti CNC Automation Limited | 98/100 | `WAIT` | INR 1125.70 | INR 1039.21 | INR 1341.93 | 1:2.5 | 0 | INR 0.00 |
+| **DATAPATTNS** | Data Patterns (India) Limited | 98/100 | `WAIT` | INR 4435.30 | INR 4132.44 | INR 5192.44 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **PERSISTENT** | 100/100 | INR 6320.00 | INR 6151.55 | INR 6741.10 | 1:2.0 |
-| **FACT** | 100/100 | INR 788.50 | INR 765.60 | INR 845.80 | 1:2.0 |
-| **HAPPSTMNDS** | 100/100 | INR 290.75 | INR 282.90 | INR 310.35 | 1:2.0 |
-| **EXIDEIND** | 100/100 | INR 400.80 | INR 391.15 | INR 424.90 | 1:2.0 |
-| **MOIL** | 100/100 | INR 223.20 | INR 218.75 | INR 234.30 | 1:2.0 |
+| **SONACOMS** | 100/100 | INR 942.60 | INR 913.45 | INR 1015.40 | 1:2.0 |
+| **KALYANKJIL** | 100/100 | INR 705.00 | INR 679.90 | INR 767.80 | 1:2.0 |
+| **HAL** | 98/100 | INR 5421.50 | INR 5231.10 | INR 5897.55 | 1:2.0 |
+| **GLENMARK** | 92/100 | INR 2902.50 | INR 2829.65 | INR 3084.65 | 1:2.0 |
+| **LUPIN** | 89/100 | INR 2162.50 | INR 2109.45 | INR 2295.10 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
