@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-02***
+*Generated on: **2026-12-03***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **METROPOLIS** | Metropolis Healthcare Limited | 100/100 | `BUY` | INR 614.95 | INR 576.58 | INR 710.88 | 1:2.5 | 0 | INR 0.00 |
-| **BOSCHLTD** | Bosch Limited | 98/100 | `WAIT` | INR 53810.00 | INR 51408.57 | INR 59813.57 | 1:2.5 | 0 | INR 0.00 |
-| **TRENT** | Trent Limited | 98/100 | `BUY` | INR 3450.00 | INR 3281.34 | INR 3871.64 | 1:2.5 | 0 | INR 0.00 |
-| **AKUMS** | AKUMS | 98/100 | `WAIT` | INR 802.95 | INR 748.59 | INR 938.84 | 1:2.5 | 0 | INR 0.00 |
-| **WEWORK** | WEWORK | 98/100 | `WAIT` | INR 709.85 | INR 667.12 | INR 816.67 | 1:2.5 | 0 | INR 0.00 |
+| **CIPLA** | Cipla Limited | 98/100 | `WAIT` | INR 1464.00 | INR 1403.89 | INR 1614.29 | 1:2.5 | 0 | INR 0.00 |
+| **AUROPHARMA** | Aurobindo Pharma Limited | 98/100 | `WAIT` | INR 1878.40 | INR 1794.93 | INR 2087.08 | 1:2.5 | 0 | INR 0.00 |
+| **BEL** | Bharat Electronics Limited | 98/100 | `WAIT` | INR 424.20 | INR 407.49 | INR 465.97 | 1:2.5 | 0 | INR 0.00 |
+| **KAJARIACER** | Kajaria Ceramics Limited | 98/100 | `BUY` | INR 1249.10 | INR 1188.79 | INR 1399.89 | 1:2.5 | 0 | INR 0.00 |
+| **AARTIPHARM** | Aarti Pharmalabs Limited | 98/100 | `WAIT` | INR 1070.70 | INR 989.39 | INR 1273.97 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **BERGEPAINT** | 100/100 | INR 478.20 | INR 471.70 | INR 494.45 | 1:2.0 |
-| **DEEPAKNTR** | 100/100 | INR 1556.00 | INR 1533.30 | INR 1612.75 | 1:2.0 |
-| **NAVINFLUOR** | 100/100 | INR 10910.00 | INR 10622.15 | INR 11629.60 | 1:2.0 |
-| **AIAENG** | 97/100 | INR 3299.40 | INR 3243.95 | INR 3438.00 | 1:2.0 |
-| **GODREJCP** | 96/100 | INR 934.00 | INR 919.60 | INR 970.00 | 1:2.0 |
+| **APOLLOHOSP** | 100/100 | INR 9384.00 | INR 9261.60 | INR 9690.00 | 1:2.0 |
+| **METROPOLIS** | 100/100 | INR 624.15 | INR 608.55 | INR 663.10 | 1:2.0 |
+| **DRREDDY** | 98/100 | INR 1405.00 | INR 1388.00 | INR 1447.50 | 1:2.0 |
+| **SUNPHARMA** | 96/100 | INR 1900.50 | INR 1874.80 | INR 1964.70 | 1:2.0 |
+| **JSL** | 96/100 | INR 710.65 | INR 698.65 | INR 740.65 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
