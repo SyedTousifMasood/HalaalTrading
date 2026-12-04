@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "market_regime": "STATE 1: Macro Bullish",
   "swing_recommendations": [
     {
@@ -65,43 +65,43 @@
   ],
   "intraday_recommendations": [
     {
-      "symbol": "APOLLOHOSP",
+      "symbol": "WIPRO",
       "score": 100,
-      "entry": 9384.0,
-      "stop_loss": 9261.6,
-      "target": 9690.0,
+      "entry": 195.49,
+      "stop_loss": 193.5,
+      "target": 200.45,
       "rr_ratio": "1:2.0"
     },
     {
-      "symbol": "METROPOLIS",
+      "symbol": "TATASTEEL",
       "score": 100,
-      "entry": 624.15,
-      "stop_loss": 608.55,
-      "target": 663.1,
+      "entry": 161.9,
+      "stop_loss": 159.6,
+      "target": 167.6,
       "rr_ratio": "1:2.0"
     },
     {
-      "symbol": "DRREDDY",
-      "score": 98,
-      "entry": 1405.0,
-      "stop_loss": 1388.0,
-      "target": 1447.5,
+      "symbol": "TATACHEM",
+      "score": 100,
+      "entry": 709.1,
+      "stop_loss": 683.0,
+      "target": 774.4,
       "rr_ratio": "1:2.0"
     },
     {
-      "symbol": "SUNPHARMA",
-      "score": 96,
-      "entry": 1900.5,
-      "stop_loss": 1874.8,
-      "target": 1964.7,
+      "symbol": "VBL",
+      "score": 100,
+      "entry": 432.9,
+      "stop_loss": 426.95,
+      "target": 447.7,
       "rr_ratio": "1:2.0"
     },
     {
-      "symbol": "JSL",
-      "score": 96,
-      "entry": 710.65,
-      "stop_loss": 698.65,
-      "target": 740.65,
+      "symbol": "MOIL",
+      "score": 100,
+      "entry": 228.25,
+      "stop_loss": 224.0,
+      "target": 238.9,
       "rr_ratio": "1:2.0"
     }
   ]

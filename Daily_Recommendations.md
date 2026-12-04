@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-03***
+*Generated on: **2026-12-04***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **APOLLOHOSP** | 100/100 | INR 9384.00 | INR 9261.60 | INR 9690.00 | 1:2.0 |
-| **METROPOLIS** | 100/100 | INR 624.15 | INR 608.55 | INR 663.10 | 1:2.0 |
-| **DRREDDY** | 98/100 | INR 1405.00 | INR 1388.00 | INR 1447.50 | 1:2.0 |
-| **SUNPHARMA** | 96/100 | INR 1900.50 | INR 1874.80 | INR 1964.70 | 1:2.0 |
-| **JSL** | 96/100 | INR 710.65 | INR 698.65 | INR 740.65 | 1:2.0 |
+| **WIPRO** | 100/100 | INR 195.49 | INR 193.50 | INR 200.45 | 1:2.0 |
+| **TATASTEEL** | 100/100 | INR 161.90 | INR 159.60 | INR 167.60 | 1:2.0 |
+| **TATACHEM** | 100/100 | INR 709.10 | INR 683.00 | INR 774.40 | 1:2.0 |
+| **VBL** | 100/100 | INR 432.90 | INR 426.95 | INR 447.70 | 1:2.0 |
+| **MOIL** | 100/100 | INR 228.25 | INR 224.00 | INR 238.90 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
