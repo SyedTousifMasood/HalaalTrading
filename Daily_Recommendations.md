@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-04***
+*Generated on: **2026-12-08***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **CIPLA** | Cipla Limited | 98/100 | `WAIT` | INR 1464.00 | INR 1403.89 | INR 1614.29 | 1:2.5 | 0 | INR 0.00 |
-| **AUROPHARMA** | Aurobindo Pharma Limited | 98/100 | `WAIT` | INR 1878.40 | INR 1794.93 | INR 2087.08 | 1:2.5 | 0 | INR 0.00 |
-| **BEL** | Bharat Electronics Limited | 98/100 | `WAIT` | INR 424.20 | INR 407.49 | INR 465.97 | 1:2.5 | 0 | INR 0.00 |
-| **KAJARIACER** | Kajaria Ceramics Limited | 98/100 | `BUY` | INR 1249.10 | INR 1188.79 | INR 1399.89 | 1:2.5 | 0 | INR 0.00 |
-| **AARTIPHARM** | Aarti Pharmalabs Limited | 98/100 | `WAIT` | INR 1070.70 | INR 989.39 | INR 1273.97 | 1:2.5 | 0 | INR 0.00 |
+| **BECTORFOOD** | Mrs. Bectors Food Specialities Limited | 100/100 | `WAIT` | INR 237.70 | INR 217.62 | INR 287.90 | 1:2.5 | 0 | INR 0.00 |
+| **JYOTICNC** | Jyoti CNC Automation Limited | 98/100 | `WAIT` | INR 1200.50 | INR 1109.94 | INR 1426.89 | 1:2.5 | 0 | INR 0.00 |
+| **BEML** | BEML Limited | 97/100 | `BUY` | INR 2544.90 | INR 2336.49 | INR 3065.94 | 1:2.5 | 0 | INR 0.00 |
+| **SRF** | SRF Limited | 95/100 | `WAIT` | INR 2734.00 | INR 2611.23 | INR 3040.93 | 1:2.5 | 0 | INR 0.00 |
+| **BHARATFORG** | Bharat Forge Limited | 95/100 | `BUY` | INR 2005.00 | INR 1888.11 | INR 2297.21 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **WIPRO** | 100/100 | INR 195.49 | INR 193.50 | INR 200.45 | 1:2.0 |
-| **TATASTEEL** | 100/100 | INR 161.90 | INR 159.60 | INR 167.60 | 1:2.0 |
-| **TATACHEM** | 100/100 | INR 709.10 | INR 683.00 | INR 774.40 | 1:2.0 |
-| **VBL** | 100/100 | INR 432.90 | INR 426.95 | INR 447.70 | 1:2.0 |
-| **MOIL** | 100/100 | INR 228.25 | INR 224.00 | INR 238.90 | 1:2.0 |
+| **INFY** | 100/100 | INR 1250.00 | INR 1217.95 | INR 1330.10 | 1:2.0 |
+| **SRF** | 100/100 | INR 2733.60 | INR 2678.35 | INR 2871.70 | 1:2.0 |
+| **DLF** | 99/100 | INR 808.35 | INR 797.20 | INR 836.15 | 1:2.0 |
+| **APOLLOHOSP** | 95/100 | INR 9395.00 | INR 9264.95 | INR 9720.10 | 1:2.0 |
+| **COALINDIA** | 95/100 | INR 391.10 | INR 388.30 | INR 398.10 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
