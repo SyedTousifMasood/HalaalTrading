@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-08***
+*Generated on: **2026-12-09***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **BECTORFOOD** | Mrs. Bectors Food Specialities Limited | 100/100 | `WAIT` | INR 237.70 | INR 217.62 | INR 287.90 | 1:2.5 | 0 | INR 0.00 |
-| **JYOTICNC** | Jyoti CNC Automation Limited | 98/100 | `WAIT` | INR 1200.50 | INR 1109.94 | INR 1426.89 | 1:2.5 | 0 | INR 0.00 |
-| **BEML** | BEML Limited | 97/100 | `BUY` | INR 2544.90 | INR 2336.49 | INR 3065.94 | 1:2.5 | 0 | INR 0.00 |
-| **SRF** | SRF Limited | 95/100 | `WAIT` | INR 2734.00 | INR 2611.23 | INR 3040.93 | 1:2.5 | 0 | INR 0.00 |
-| **BHARATFORG** | Bharat Forge Limited | 95/100 | `BUY` | INR 2005.00 | INR 1888.11 | INR 2297.21 | 1:2.5 | 0 | INR 0.00 |
+| **GAIL** | GAIL (India) Limited | 100/100 | `BUY` | INR 196.41 | INR 187.72 | INR 218.13 | 1:2.5 | 0 | INR 0.00 |
+| **SAGILITY** | Sagility Limited | 98/100 | `BUY` | INR 47.10 | INR 44.39 | INR 53.87 | 1:2.5 | 2 | INR 94.20 |
+| **DIXON** | Dixon Technologies (India) Limited | 98/100 | `BUY` | INR 13477.00 | INR 12478.00 | INR 15974.50 | 1:2.5 | 0 | INR 0.00 |
+| **INDGN** | INDGN | 98/100 | `WAIT` | INR 707.65 | INR 669.71 | INR 802.51 | 1:2.5 | 0 | INR 0.00 |
+| **TRIDENT** | Trident Limited | 98/100 | `WAIT` | INR 24.09 | INR 22.77 | INR 27.40 | 1:2.5 | 4 | INR 96.36 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **INFY** | 100/100 | INR 1250.00 | INR 1217.95 | INR 1330.10 | 1:2.0 |
-| **SRF** | 100/100 | INR 2733.60 | INR 2678.35 | INR 2871.70 | 1:2.0 |
-| **DLF** | 99/100 | INR 808.35 | INR 797.20 | INR 836.15 | 1:2.0 |
-| **APOLLOHOSP** | 95/100 | INR 9395.00 | INR 9264.95 | INR 9720.10 | 1:2.0 |
-| **COALINDIA** | 95/100 | INR 391.10 | INR 388.30 | INR 398.10 | 1:2.0 |
+| **GRANULES** | 100/100 | INR 847.00 | INR 837.95 | INR 869.60 | 1:2.0 |
+| **KPITTECH** | 100/100 | INR 551.40 | INR 536.80 | INR 587.90 | 1:2.0 |
+| **RATNAMANI** | 100/100 | INR 2281.00 | INR 2260.95 | INR 2331.10 | 1:2.0 |
+| **NAVINFLUOR** | 100/100 | INR 11413.00 | INR 11140.90 | INR 12093.25 | 1:2.0 |
+| **NHPC** | 100/100 | INR 79.25 | INR 78.35 | INR 81.45 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
