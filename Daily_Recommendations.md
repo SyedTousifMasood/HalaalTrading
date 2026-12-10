@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-09***
+*Generated on: **2026-12-10***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **GAIL** | GAIL (India) Limited | 100/100 | `BUY` | INR 196.41 | INR 187.72 | INR 218.13 | 1:2.5 | 0 | INR 0.00 |
-| **SAGILITY** | Sagility Limited | 98/100 | `BUY` | INR 47.10 | INR 44.39 | INR 53.87 | 1:2.5 | 2 | INR 94.20 |
-| **DIXON** | Dixon Technologies (India) Limited | 98/100 | `BUY` | INR 13477.00 | INR 12478.00 | INR 15974.50 | 1:2.5 | 0 | INR 0.00 |
-| **INDGN** | INDGN | 98/100 | `WAIT` | INR 707.65 | INR 669.71 | INR 802.51 | 1:2.5 | 0 | INR 0.00 |
-| **TRIDENT** | Trident Limited | 98/100 | `WAIT` | INR 24.09 | INR 22.77 | INR 27.40 | 1:2.5 | 4 | INR 96.36 |
+| **HIKAL** | Hikal Limited | 98/100 | `BUY` | INR 236.26 | INR 220.10 | INR 276.66 | 1:2.5 | 0 | INR 0.00 |
+| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `WAIT` | INR 1795.50 | INR 1679.36 | INR 2085.86 | 1:2.5 | 0 | INR 0.00 |
+| **GHCL** | GHCL Limited | 98/100 | `BUY` | INR 465.00 | INR 435.94 | INR 537.64 | 1:2.5 | 0 | INR 0.00 |
+| **ARVIND** | Arvind Limited | 98/100 | `BUY` | INR 533.25 | INR 497.99 | INR 621.39 | 1:2.5 | 0 | INR 0.00 |
+| **ARKADE** | ARKADE | 98/100 | `BUY` | INR 120.36 | INR 111.37 | INR 142.83 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **GRANULES** | 100/100 | INR 847.00 | INR 837.95 | INR 869.60 | 1:2.0 |
-| **KPITTECH** | 100/100 | INR 551.40 | INR 536.80 | INR 587.90 | 1:2.0 |
-| **RATNAMANI** | 100/100 | INR 2281.00 | INR 2260.95 | INR 2331.10 | 1:2.0 |
-| **NAVINFLUOR** | 100/100 | INR 11413.00 | INR 11140.90 | INR 12093.25 | 1:2.0 |
-| **NHPC** | 100/100 | INR 79.25 | INR 78.35 | INR 81.45 | 1:2.0 |
+| **KEC** | 100/100 | INR 301.50 | INR 294.85 | INR 318.10 | 1:2.0 |
+| **EXIDEIND** | 93/100 | INR 394.90 | INR 386.20 | INR 416.60 | 1:2.0 |
+| **BIOCON** | 89/100 | INR 405.40 | INR 395.10 | INR 431.10 | 1:2.0 |
+| **PIDILITIND** | 82/100 | INR 1606.20 | INR 1581.35 | INR 1668.30 | 1:2.0 |
+| **AJANTPHARM** | 80/100 | INR 3330.60 | INR 3277.10 | INR 3464.40 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
