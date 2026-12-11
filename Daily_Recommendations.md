@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-10***
+*Generated on: **2026-12-11***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **HIKAL** | Hikal Limited | 98/100 | `BUY` | INR 236.26 | INR 220.10 | INR 276.66 | 1:2.5 | 0 | INR 0.00 |
-| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `WAIT` | INR 1795.50 | INR 1679.36 | INR 2085.86 | 1:2.5 | 0 | INR 0.00 |
-| **GHCL** | GHCL Limited | 98/100 | `BUY` | INR 465.00 | INR 435.94 | INR 537.64 | 1:2.5 | 0 | INR 0.00 |
-| **ARVIND** | Arvind Limited | 98/100 | `BUY` | INR 533.25 | INR 497.99 | INR 621.39 | 1:2.5 | 0 | INR 0.00 |
-| **ARKADE** | ARKADE | 98/100 | `BUY` | INR 120.36 | INR 111.37 | INR 142.83 | 1:2.5 | 0 | INR 0.00 |
+| **VIJAYA** | Vijaya Diagnostic Centre Limited | 98/100 | `WAIT` | INR 1628.40 | INR 1508.16 | INR 1929.01 | 1:2.5 | 0 | INR 0.00 |
+| **DATAPATTNS** | Data Patterns (India) Limited | 98/100 | `WAIT` | INR 4714.60 | INR 4306.39 | INR 5735.14 | 1:2.5 | 0 | INR 0.00 |
+| **APOLLOTYRE** | Apollo Tyres Limited | 98/100 | `BUY` | INR 449.50 | INR 425.92 | INR 508.45 | 1:2.5 | 0 | INR 0.00 |
+| **AARTIDRUGS** | Aarti Drugs Limited | 96/100 | `BUY` | INR 541.60 | INR 502.49 | INR 639.37 | 1:2.5 | 0 | INR 0.00 |
+| **MANKIND** | Mankind Pharma Limited | 95/100 | `WAIT` | INR 2758.20 | INR 2655.94 | INR 3013.84 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **KEC** | 100/100 | INR 301.50 | INR 294.85 | INR 318.10 | 1:2.0 |
-| **EXIDEIND** | 93/100 | INR 394.90 | INR 386.20 | INR 416.60 | 1:2.0 |
-| **BIOCON** | 89/100 | INR 405.40 | INR 395.10 | INR 431.10 | 1:2.0 |
-| **PIDILITIND** | 82/100 | INR 1606.20 | INR 1581.35 | INR 1668.30 | 1:2.0 |
-| **AJANTPHARM** | 80/100 | INR 3330.60 | INR 3277.10 | INR 3464.40 | 1:2.0 |
+| **ASIANPAINT** | 100/100 | INR 2612.90 | INR 2582.40 | INR 2689.20 | 1:2.0 |
+| **MGL** | 100/100 | INR 1074.80 | INR 1064.80 | INR 1099.85 | 1:2.0 |
+| **ENDURANCE** | 92/100 | INR 2724.40 | INR 2647.60 | INR 2916.40 | 1:2.0 |
+| **JSL** | 86/100 | INR 704.60 | INR 696.10 | INR 725.80 | 1:2.0 |
+| **VINATIORGA** | 82/100 | INR 1153.00 | INR 1142.05 | INR 1180.40 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
