@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-12***
+*Generated on: **2026-12-15***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **COROMANDEL** | Coromandel International Limited | 98/100 | `WAIT` | INR 2028.30 | INR 1928.47 | INR 2277.87 | 1:2.5 | 0 | INR 0.00 |
-| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `WAIT` | INR 1796.10 | INR 1679.96 | INR 2086.46 | 1:2.5 | 0 | INR 0.00 |
-| **GHCL** | GHCL Limited | 98/100 | `BUY` | INR 471.55 | INR 440.10 | INR 550.17 | 1:2.5 | 0 | INR 0.00 |
-| **GAIL** | GAIL (India) Limited | 98/100 | `BUY` | INR 201.38 | INR 192.20 | INR 224.33 | 1:2.5 | 0 | INR 0.00 |
-| **APOLLOTYRE** | Apollo Tyres Limited | 98/100 | `WAIT` | INR 435.70 | INR 414.02 | INR 489.90 | 1:2.5 | 0 | INR 0.00 |
+| **ARVIND** | Arvind Limited | 100/100 | `BUY` | INR 551.10 | INR 514.88 | INR 641.65 | 1:2.5 | 0 | INR 0.00 |
+| **SUNPHARMA** | Sun Pharmaceutical Industries Limited | 98/100 | `BUY` | INR 2042.60 | INR 1952.70 | INR 2267.35 | 1:2.5 | 0 | INR 0.00 |
+| **APOLLOHOSP** | Apollo Hospitals Enterprise Limited | 98/100 | `WAIT` | INR 9576.50 | INR 9245.79 | INR 10403.29 | 1:2.5 | 0 | INR 0.00 |
+| **MGL** | Mahanagar Gas Limited | 98/100 | `WAIT` | INR 1110.20 | INR 1063.11 | INR 1227.91 | 1:2.5 | 0 | INR 0.00 |
+| **GILLETTE** | Gillette India Limited | 98/100 | `BUY` | INR 7505.00 | INR 7234.93 | INR 8180.18 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **ASIANPAINT** | 100/100 | INR 2622.80 | INR 2592.30 | INR 2699.10 | 1:2.0 |
-| **HEROMOTOCO** | 100/100 | INR 5497.00 | INR 5422.45 | INR 5683.40 | 1:2.0 |
-| **BRITANNIA** | 100/100 | INR 4955.00 | INR 4905.00 | INR 5080.05 | 1:2.0 |
-| **TITAN** | 100/100 | INR 4800.00 | INR 4687.60 | INR 5080.95 | 1:2.0 |
-| **BAJAJ-AUTO** | 100/100 | INR 10464.00 | INR 10321.50 | INR 10820.25 | 1:2.0 |
+| **SUNPHARMA** | 100/100 | INR 2039.30 | INR 1998.05 | INR 2142.45 | 1:2.0 |
+| **CIPLA** | 100/100 | INR 1529.50 | INR 1513.80 | INR 1568.80 | 1:2.0 |
+| **COLPAL** | 100/100 | INR 1715.00 | INR 1698.40 | INR 1756.45 | 1:2.0 |
+| **VOLTAS** | 100/100 | INR 1239.90 | INR 1224.95 | INR 1277.35 | 1:2.0 |
+| **PERSISTENT** | 100/100 | INR 6437.50 | INR 6331.30 | INR 6703.00 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
