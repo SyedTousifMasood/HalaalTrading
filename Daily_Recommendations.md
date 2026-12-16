@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `WAIT` | INR 1772.20 | INR 1635.04 | INR 2115.09 | 1:2.5 | 0 | INR 0.00 |
-| **SUNPHARMA** | Sun Pharmaceutical Industries Limited | 96/100 | `WAIT` | INR 2062.50 | INR 1970.64 | INR 2292.14 | 1:2.5 | 0 | INR 0.00 |
-| **HUBTOWN** | Hubtown Limited | 95/100 | `BUY` | INR 253.23 | INR 225.40 | INR 322.80 | 1:2.5 | 0 | INR 0.00 |
-| **HLEGLAS** | HLE Glascoat Limited | 95/100 | `BUY` | INR 483.25 | INR 443.53 | INR 582.55 | 1:2.5 | 0 | INR 0.00 |
-| **GLENMARK** | Glenmark Pharmaceuticals Limited | 95/100 | `WAIT` | INR 3124.20 | INR 2921.61 | INR 3630.66 | 1:2.5 | 0 | INR 0.00 |
+| **ARVIND** | Arvind Limited | 100/100 | `BUY` | INR 551.10 | INR 514.88 | INR 641.65 | 1:2.5 | 0 | INR 0.00 |
+| **APOLLOHOSP** | Apollo Hospitals Enterprise Limited | 98/100 | `WAIT` | INR 9576.50 | INR 9245.79 | INR 10403.29 | 1:2.5 | 0 | INR 0.00 |
+| **TECHM** | Tech Mahindra Limited | 98/100 | `BUY` | INR 958.35 | INR 896.41 | INR 1113.21 | 1:2.5 | 0 | INR 0.00 |
+| **VMART** | V-Mart Retail Limited | 98/100 | `BUY` | INR 809.75 | INR 763.56 | INR 925.21 | 1:2.5 | 0 | INR 0.00 |
+| **MGL** | Mahanagar Gas Limited | 98/100 | `WAIT` | INR 1110.20 | INR 1063.11 | INR 1227.91 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **BERGEPAINT** | 99/100 | INR 454.50 | INR 447.90 | INR 471.00 | 1:2.0 |
-| **NESTLEIND** | 89/100 | INR 1322.70 | INR 1308.40 | INR 1358.40 | 1:2.0 |
-| **COLPAL** | 84/100 | INR 1730.00 | INR 1713.40 | INR 1771.45 | 1:2.0 |
-| **VOLTAS** | 83/100 | INR 1237.60 | INR 1225.95 | INR 1266.80 | 1:2.0 |
-| **LUPIN** | 81/100 | INR 2137.50 | INR 2120.35 | INR 2180.40 | 1:2.0 |
+| **DABUR** | 100/100 | INR 400.70 | INR 397.60 | INR 408.40 | 1:2.0 |
+| **LUPIN** | 100/100 | INR 2152.50 | INR 2130.30 | INR 2208.00 | 1:2.0 |
+| **TATACOMM** | 100/100 | INR 1831.00 | INR 1775.80 | INR 1969.00 | 1:2.0 |
+| **MASTEK** | 100/100 | INR 1597.20 | INR 1577.80 | INR 1645.70 | 1:2.0 |
+| **JSL** | 100/100 | INR 691.00 | INR 683.00 | INR 710.95 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**

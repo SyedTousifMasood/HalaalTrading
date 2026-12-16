@@ -3,61 +3,61 @@
   "market_regime": "STATE 1: Macro Bullish",
   "swing_recommendations": [
     {
-      "symbol": "ASTRAMICRO",
-      "name": "Astra Microwave Products Limited",
-      "close": 1772.199951171875,
+      "symbol": "ARVIND",
+      "name": "Arvind Limited",
+      "close": 551.0999755859375,
+      "score": 100,
+      "signal": "BUY",
+      "stop_loss": 514.8785400390625,
+      "target": 641.653564453125,
+      "qty": 0,
+      "allocation": 0.0,
+      "rr_ratio": "1:2.5"
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "name": "Apollo Hospitals Enterprise Limited",
+      "close": 9576.5,
       "score": 98,
       "signal": "WAIT",
-      "stop_loss": 1635.0427769252233,
-      "target": 2115.0928867885045,
+      "stop_loss": 9245.785714285714,
+      "target": 10403.285714285714,
       "qty": 0,
       "allocation": 0.0,
       "rr_ratio": "1:2.5"
     },
     {
-      "symbol": "SUNPHARMA",
-      "name": "Sun Pharmaceutical Industries Limited",
-      "close": 2062.5,
-      "score": 96,
-      "signal": "WAIT",
-      "stop_loss": 1970.642857142857,
-      "target": 2292.1428571428573,
-      "qty": 0,
-      "allocation": 0.0,
-      "rr_ratio": "1:2.5"
-    },
-    {
-      "symbol": "HUBTOWN",
-      "name": "Hubtown Limited",
-      "close": 253.22999572753906,
-      "score": 95,
+      "symbol": "TECHM",
+      "name": "Tech Mahindra Limited",
+      "close": 958.3499755859375,
+      "score": 98,
       "signal": "BUY",
-      "stop_loss": 225.3999960763114,
-      "target": 322.80499485560824,
+      "stop_loss": 896.4071132114956,
+      "target": 1113.2071315220423,
       "qty": 0,
       "allocation": 0.0,
       "rr_ratio": "1:2.5"
     },
     {
-      "symbol": "HLEGLAS",
-      "name": "HLE Glascoat Limited",
-      "close": 483.25,
-      "score": 95,
+      "symbol": "VMART",
+      "name": "V-Mart Retail Limited",
+      "close": 809.75,
+      "score": 98,
       "signal": "BUY",
-      "stop_loss": 443.528573172433,
-      "target": 582.5535670689175,
+      "stop_loss": 763.5642613002232,
+      "target": 925.2143467494419,
       "qty": 0,
       "allocation": 0.0,
       "rr_ratio": "1:2.5"
     },
     {
-      "symbol": "GLENMARK",
-      "name": "Glenmark Pharmaceuticals Limited",
-      "close": 3124.199951171875,
-      "score": 95,
+      "symbol": "MGL",
+      "name": "Mahanagar Gas Limited",
+      "close": 1110.199951171875,
+      "score": 98,
       "signal": "WAIT",
-      "stop_loss": 2921.6143624441966,
-      "target": 3630.6639229910716,
+      "stop_loss": 1063.114222935268,
+      "target": 1227.914271763393,
       "qty": 0,
       "allocation": 0.0,
       "rr_ratio": "1:2.5"
@@ -65,43 +65,43 @@
   ],
   "intraday_recommendations": [
     {
-      "symbol": "BERGEPAINT",
-      "score": 99,
-      "entry": 454.5,
-      "stop_loss": 447.9,
-      "target": 471.0,
-      "rr_ratio": "1:2.0"
-    },
-    {
-      "symbol": "NESTLEIND",
-      "score": 89,
-      "entry": 1322.7,
-      "stop_loss": 1308.4,
-      "target": 1358.4,
-      "rr_ratio": "1:2.0"
-    },
-    {
-      "symbol": "COLPAL",
-      "score": 84,
-      "entry": 1730.0,
-      "stop_loss": 1713.4,
-      "target": 1771.45,
-      "rr_ratio": "1:2.0"
-    },
-    {
-      "symbol": "VOLTAS",
-      "score": 83,
-      "entry": 1237.6,
-      "stop_loss": 1225.95,
-      "target": 1266.8,
+      "symbol": "DABUR",
+      "score": 100,
+      "entry": 400.7,
+      "stop_loss": 397.6,
+      "target": 408.4,
       "rr_ratio": "1:2.0"
     },
     {
       "symbol": "LUPIN",
-      "score": 81,
-      "entry": 2137.5,
-      "stop_loss": 2120.35,
-      "target": 2180.4,
+      "score": 100,
+      "entry": 2152.5,
+      "stop_loss": 2130.3,
+      "target": 2208.0,
+      "rr_ratio": "1:2.0"
+    },
+    {
+      "symbol": "TATACOMM",
+      "score": 100,
+      "entry": 1831.0,
+      "stop_loss": 1775.8,
+      "target": 1969.0,
+      "rr_ratio": "1:2.0"
+    },
+    {
+      "symbol": "MASTEK",
+      "score": 100,
+      "entry": 1597.2,
+      "stop_loss": 1577.8,
+      "target": 1645.7,
+      "rr_ratio": "1:2.0"
+    },
+    {
+      "symbol": "JSL",
+      "score": 100,
+      "entry": 691.0,
+      "stop_loss": 683.0,
+      "target": 710.95,
       "rr_ratio": "1:2.0"
     }
   ]
