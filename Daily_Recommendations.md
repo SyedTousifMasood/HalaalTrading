@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-15***
+*Generated on: **2026-12-16***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **ARVIND** | Arvind Limited | 100/100 | `BUY` | INR 551.10 | INR 514.88 | INR 641.65 | 1:2.5 | 0 | INR 0.00 |
-| **SUNPHARMA** | Sun Pharmaceutical Industries Limited | 98/100 | `BUY` | INR 2042.60 | INR 1952.70 | INR 2267.35 | 1:2.5 | 0 | INR 0.00 |
-| **APOLLOHOSP** | Apollo Hospitals Enterprise Limited | 98/100 | `WAIT` | INR 9576.50 | INR 9245.79 | INR 10403.29 | 1:2.5 | 0 | INR 0.00 |
-| **MGL** | Mahanagar Gas Limited | 98/100 | `WAIT` | INR 1110.20 | INR 1063.11 | INR 1227.91 | 1:2.5 | 0 | INR 0.00 |
-| **GILLETTE** | Gillette India Limited | 98/100 | `BUY` | INR 7505.00 | INR 7234.93 | INR 8180.18 | 1:2.5 | 0 | INR 0.00 |
+| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `WAIT` | INR 1772.20 | INR 1635.04 | INR 2115.09 | 1:2.5 | 0 | INR 0.00 |
+| **SUNPHARMA** | Sun Pharmaceutical Industries Limited | 96/100 | `WAIT` | INR 2062.50 | INR 1970.64 | INR 2292.14 | 1:2.5 | 0 | INR 0.00 |
+| **HUBTOWN** | Hubtown Limited | 95/100 | `BUY` | INR 253.23 | INR 225.40 | INR 322.80 | 1:2.5 | 0 | INR 0.00 |
+| **HLEGLAS** | HLE Glascoat Limited | 95/100 | `BUY` | INR 483.25 | INR 443.53 | INR 582.55 | 1:2.5 | 0 | INR 0.00 |
+| **GLENMARK** | Glenmark Pharmaceuticals Limited | 95/100 | `WAIT` | INR 3124.20 | INR 2921.61 | INR 3630.66 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **SUNPHARMA** | 100/100 | INR 2039.30 | INR 1998.05 | INR 2142.45 | 1:2.0 |
-| **CIPLA** | 100/100 | INR 1529.50 | INR 1513.80 | INR 1568.80 | 1:2.0 |
-| **COLPAL** | 100/100 | INR 1715.00 | INR 1698.40 | INR 1756.45 | 1:2.0 |
-| **VOLTAS** | 100/100 | INR 1239.90 | INR 1224.95 | INR 1277.35 | 1:2.0 |
-| **PERSISTENT** | 100/100 | INR 6437.50 | INR 6331.30 | INR 6703.00 | 1:2.0 |
+| **BERGEPAINT** | 99/100 | INR 454.50 | INR 447.90 | INR 471.00 | 1:2.0 |
+| **NESTLEIND** | 89/100 | INR 1322.70 | INR 1308.40 | INR 1358.40 | 1:2.0 |
+| **COLPAL** | 84/100 | INR 1730.00 | INR 1713.40 | INR 1771.45 | 1:2.0 |
+| **VOLTAS** | 83/100 | INR 1237.60 | INR 1225.95 | INR 1266.80 | 1:2.0 |
+| **LUPIN** | 81/100 | INR 2137.50 | INR 2120.35 | INR 2180.40 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
