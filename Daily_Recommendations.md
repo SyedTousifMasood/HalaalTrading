@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-17***
+*Generated on: **2026-12-18***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **SUNPHARMA** | Sun Pharmaceutical Industries Limited | 98/100 | `BUY` | INR 2084.30 | INR 1990.94 | INR 2317.69 | 1:2.5 | 0 | INR 0.00 |
-| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `BUY` | INR 1761.30 | INR 1624.14 | INR 2104.19 | 1:2.5 | 0 | INR 0.00 |
-| **TORNTPHARM** | Torrent Pharmaceuticals Limited | 98/100 | `WAIT` | INR 5184.50 | INR 4967.73 | INR 5726.43 | 1:2.5 | 0 | INR 0.00 |
-| **HPL** | HPL Electric & Power Limited | 95/100 | `BUY` | INR 328.79 | INR 292.21 | INR 420.23 | 1:2.5 | 0 | INR 0.00 |
-| **GATEWAY** | Gateway Distriparks Limited | 95/100 | `WAIT` | INR 57.36 | INR 52.09 | INR 70.53 | 1:2.5 | 1 | INR 57.36 |
+| **JAIBALAJI** | Jai Balaji Industries Limited | 100/100 | `BUY` | INR 70.38 | INR 64.56 | INR 84.94 | 1:2.5 | 1 | INR 70.38 |
+| **BLUESTONE** | BLUESTONE | 98/100 | `WAIT` | INR 754.25 | INR 693.49 | INR 906.16 | 1:2.5 | 0 | INR 0.00 |
+| **INOXINDIA** | INOX India Limited | 95/100 | `BUY` | INR 2686.40 | INR 2467.47 | INR 3233.72 | 1:2.5 | 0 | INR 0.00 |
+| **ALEMBICLTD** | Alembic Limited | 95/100 | `WAIT` | INR 109.19 | INR 101.07 | INR 129.50 | 1:2.5 | 0 | INR 0.00 |
+| **SYRMA** | Syrma SGS Technology Limited | 95/100 | `WAIT` | INR 1680.00 | INR 1552.47 | INR 1998.82 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **EICHERMOT** | 100/100 | INR 8405.00 | INR 8308.25 | INR 8646.90 | 1:2.0 |
-| **LUPIN** | 100/100 | INR 2205.00 | INR 2168.95 | INR 2295.15 | 1:2.0 |
-| **DIXON** | 100/100 | INR 12723.00 | INR 12545.10 | INR 13167.75 | 1:2.0 |
-| **COROMANDEL** | 100/100 | INR 2099.00 | INR 2048.25 | INR 2225.90 | 1:2.0 |
-| **SYNGENE** | 100/100 | INR 438.15 | INR 424.55 | INR 472.15 | 1:2.0 |
+| **HINDUNILVR** | 100/100 | INR 2173.00 | INR 2145.60 | INR 2241.50 | 1:2.0 |
+| **NESTLEIND** | 100/100 | INR 1328.70 | INR 1312.60 | INR 1368.95 | 1:2.0 |
+| **ULTRACEMCO** | 100/100 | INR 12044.00 | INR 11895.20 | INR 12416.00 | 1:2.0 |
+| **ONGC** | 100/100 | INR 218.44 | INR 216.60 | INR 223.05 | 1:2.0 |
+| **HEROMOTOCO** | 100/100 | INR 5335.00 | INR 5259.85 | INR 5522.90 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
