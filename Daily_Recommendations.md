@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-21***
+*Generated on: **2026-12-22***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **COROMANDEL** | Coromandel International Limited | 100/100 | `BUY` | INR 2120.00 | INR 1981.86 | INR 2465.36 | 1:2.5 | 0 | INR 0.00 |
-| **CEMPRO** | Cemindia Projects Limited | 98/100 | `WAIT` | INR 1392.80 | INR 1294.64 | INR 1638.19 | 1:2.5 | 0 | INR 0.00 |
-| **DOMS** | DOMS Industries Limited | 98/100 | `BUY` | INR 2518.40 | INR 2339.70 | INR 2965.15 | 1:2.5 | 0 | INR 0.00 |
-| **APLLTD** | Alembic Pharmaceuticals Limited | 98/100 | `WAIT` | INR 1121.00 | INR 1045.24 | INR 1310.39 | 1:2.5 | 0 | INR 0.00 |
-| **BBOX** | Black Box Limited | 98/100 | `BUY` | INR 1101.55 | INR 949.11 | INR 1482.66 | 1:2.5 | 0 | INR 0.00 |
+| **CEMPRO** | Cemindia Projects Limited | 100/100 | `WAIT` | INR 1398.90 | INR 1298.39 | INR 1650.19 | 1:2.5 | 0 | INR 0.00 |
+| **GSPCROP** | GSPCROP | 98/100 | `BUY` | INR 527.45 | INR 482.64 | INR 639.47 | 1:2.5 | 0 | INR 0.00 |
+| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `BUY` | INR 1827.10 | INR 1694.21 | INR 2159.31 | 1:2.5 | 0 | INR 0.00 |
+| **ALEMBICLTD** | Alembic Limited | 98/100 | `BUY` | INR 109.99 | INR 102.16 | INR 129.56 | 1:2.5 | 0 | INR 0.00 |
+| **IVALUE** | iValue Infosolutions Limited | 98/100 | `BUY` | INR 315.72 | INR 259.93 | INR 455.20 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **TITAN** | 100/100 | INR 4753.00 | INR 4690.00 | INR 4910.50 | 1:2.0 |
-| **GODREJCP** | 100/100 | INR 877.30 | INR 864.60 | INR 909.00 | 1:2.0 |
-| **THERMAX** | 100/100 | INR 2713.00 | INR 2696.15 | INR 2755.15 | 1:2.0 |
-| **AIAENG** | 100/100 | INR 3136.00 | INR 3107.50 | INR 3207.25 | 1:2.0 |
-| **AARTIIND** | 100/100 | INR 462.00 | INR 453.75 | INR 482.65 | 1:2.0 |
+| **ULTRACEMCO** | 100/100 | INR 11820.00 | INR 11661.90 | INR 12215.25 | 1:2.0 |
+| **COALINDIA** | 100/100 | INR 387.70 | INR 384.90 | INR 394.65 | 1:2.0 |
+| **MANKIND** | 100/100 | INR 2782.90 | INR 2748.65 | INR 2868.55 | 1:2.0 |
+| **ERIS** | 100/100 | INR 1307.00 | INR 1287.65 | INR 1355.40 | 1:2.0 |
+| **POLYMED** | 100/100 | INR 1929.90 | INR 1842.00 | INR 2149.65 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
