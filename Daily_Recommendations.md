@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-22***
+*Generated on: **2026-12-23***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **CEMPRO** | Cemindia Projects Limited | 100/100 | `WAIT` | INR 1398.90 | INR 1298.39 | INR 1650.19 | 1:2.5 | 0 | INR 0.00 |
-| **GSPCROP** | GSPCROP | 98/100 | `BUY` | INR 527.45 | INR 482.64 | INR 639.47 | 1:2.5 | 0 | INR 0.00 |
-| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `BUY` | INR 1827.10 | INR 1694.21 | INR 2159.31 | 1:2.5 | 0 | INR 0.00 |
-| **ALEMBICLTD** | Alembic Limited | 98/100 | `BUY` | INR 109.99 | INR 102.16 | INR 129.56 | 1:2.5 | 0 | INR 0.00 |
-| **IVALUE** | iValue Infosolutions Limited | 98/100 | `BUY` | INR 315.72 | INR 259.93 | INR 455.20 | 1:2.5 | 0 | INR 0.00 |
+| **GSPCROP** | GSPCROP | 98/100 | `WAIT` | INR 534.85 | INR 492.16 | INR 641.56 | 1:2.5 | 0 | INR 0.00 |
+| **ALEMBICLTD** | Alembic Limited | 98/100 | `BUY` | INR 113.53 | INR 105.14 | INR 134.50 | 1:2.5 | 0 | INR 0.00 |
+| **TITAN** | Titan Company Limited | 98/100 | `WAIT` | INR 4800.00 | INR 4567.91 | INR 5380.21 | 1:2.5 | 0 | INR 0.00 |
+| **METROPOLIS** | Metropolis Healthcare Limited | 96/100 | `WAIT` | INR 657.65 | INR 620.45 | INR 750.65 | 1:2.5 | 0 | INR 0.00 |
+| **GLENMARK** | Glenmark Pharmaceuticals Limited | 95/100 | `WAIT` | INR 3330.80 | INR 3112.96 | INR 3875.41 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **ULTRACEMCO** | 100/100 | INR 11820.00 | INR 11661.90 | INR 12215.25 | 1:2.0 |
-| **COALINDIA** | 100/100 | INR 387.70 | INR 384.90 | INR 394.65 | 1:2.0 |
-| **MANKIND** | 100/100 | INR 2782.90 | INR 2748.65 | INR 2868.55 | 1:2.0 |
-| **ERIS** | 100/100 | INR 1307.00 | INR 1287.65 | INR 1355.40 | 1:2.0 |
-| **POLYMED** | 100/100 | INR 1929.90 | INR 1842.00 | INR 2149.65 | 1:2.0 |
+| **HINDUNILVR** | 100/100 | INR 2179.50 | INR 2163.75 | INR 2218.90 | 1:2.0 |
+| **ULTRACEMCO** | 100/100 | INR 11867.00 | INR 11752.70 | INR 12152.75 | 1:2.0 |
+| **CIPLA** | 100/100 | INR 1557.70 | INR 1530.50 | INR 1625.65 | 1:2.0 |
+| **PIDILITIND** | 100/100 | INR 1600.00 | INR 1579.95 | INR 1650.20 | 1:2.0 |
+| **BOSCHLTD** | 100/100 | INR 3270.00 | INR 555.60 | INR 10056.00 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
