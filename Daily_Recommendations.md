@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-24***
+*Generated on: **2026-12-25***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **GOPAL** | Gopal Snacks Limited | 100/100 | `WAIT` | INR 278.20 | INR 265.77 | INR 309.27 | 1:2.5 | 0 | INR 0.00 |
-| **SYRMA** | Syrma SGS Technology Limited | 100/100 | `WAIT` | INR 1698.00 | INR 1576.06 | INR 2002.86 | 1:2.5 | 0 | INR 0.00 |
-| **GSPCROP** | GSPCROP | 98/100 | `WAIT` | INR 542.20 | INR 500.15 | INR 647.32 | 1:2.5 | 0 | INR 0.00 |
-| **CIPLA** | Cipla Limited | 98/100 | `WAIT` | INR 1564.50 | INR 1488.83 | INR 1753.68 | 1:2.5 | 0 | INR 0.00 |
-| **LAURUSLABS** | Laurus Labs Limited | 98/100 | `WAIT` | INR 2881.30 | INR 2702.99 | INR 3327.09 | 1:2.5 | 0 | INR 0.00 |
+| **WEL** | Wonder Electricals Limited | 98/100 | `BUY` | INR 95.32 | INR 89.43 | INR 110.05 | 1:2.5 | 1 | INR 95.32 |
+| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `BUY` | INR 1892.50 | INR 1749.53 | INR 2249.93 | 1:2.5 | 0 | INR 0.00 |
+| **FORTIS** | Fortis Healthcare Limited | 98/100 | `WAIT` | INR 907.60 | INR 858.04 | INR 1031.49 | 1:2.5 | 0 | INR 0.00 |
+| **AETHER** | Aether Industries Limited | 95/100 | `BUY` | INR 2084.80 | INR 1936.84 | INR 2454.69 | 1:2.5 | 0 | INR 0.00 |
+| **COROMANDEL** | Coromandel International Limited | 95/100 | `BUY` | INR 2072.20 | INR 1925.89 | INR 2437.99 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
