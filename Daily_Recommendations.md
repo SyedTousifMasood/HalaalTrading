@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-25***
+*Generated on: **2026-12-29***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -23,10 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **TATACOMM** | 100/100 | INR 1715.20 | INR 1671.50 | INR 1824.45 | 1:2.0 |
-| **AARTIIND** | 100/100 | INR 455.95 | INR 446.60 | INR 479.30 | 1:2.0 |
-| **TRENT** | 94/100 | INR 3216.10 | INR 3174.90 | INR 3319.15 | 1:2.0 |
-| **ABB** | 78/100 | INR 7575.00 | INR 7485.60 | INR 7798.50 | 1:2.0 |
+| **HINDUNILVR** | 100/100 | INR 2144.50 | INR 2123.60 | INR 2196.70 | 1:2.0 |
+| **NESTLEIND** | 100/100 | INR 1288.10 | INR 1274.70 | INR 1321.55 | 1:2.0 |
+| **BIOCON** | 100/100 | INR 429.90 | INR 423.70 | INR 445.45 | 1:2.0 |
+| **POLYMED** | 100/100 | INR 1988.50 | INR 1933.80 | INR 2125.30 | 1:2.0 |
+| **TATACOMM** | 100/100 | INR 1727.90 | INR 1693.80 | INR 1813.15 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
