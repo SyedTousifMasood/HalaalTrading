@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **WEL** | Wonder Electricals Limited | 98/100 | `BUY` | INR 95.32 | INR 89.43 | INR 110.05 | 1:2.5 | 1 | INR 95.32 |
-| **ASTRAMICRO** | Astra Microwave Products Limited | 98/100 | `BUY` | INR 1892.50 | INR 1749.53 | INR 2249.93 | 1:2.5 | 0 | INR 0.00 |
-| **FORTIS** | Fortis Healthcare Limited | 98/100 | `WAIT` | INR 907.60 | INR 858.04 | INR 1031.49 | 1:2.5 | 0 | INR 0.00 |
-| **AETHER** | Aether Industries Limited | 95/100 | `BUY` | INR 2084.80 | INR 1936.84 | INR 2454.69 | 1:2.5 | 0 | INR 0.00 |
-| **COROMANDEL** | Coromandel International Limited | 95/100 | `BUY` | INR 2072.20 | INR 1925.89 | INR 2437.99 | 1:2.5 | 0 | INR 0.00 |
+| **TENNIND** | TENNIND | 98/100 | `BUY` | INR 523.20 | INR 479.16 | INR 633.31 | 1:2.5 | 0 | INR 0.00 |
+| **METROPOLIS** | Metropolis Healthcare Limited | 98/100 | `WAIT` | INR 662.05 | INR 619.53 | INR 768.35 | 1:2.5 | 0 | INR 0.00 |
+| **VINATIORGA** | Vinati Organics Limited | 98/100 | `BUY` | INR 1233.80 | INR 1150.51 | INR 1442.01 | 1:2.5 | 0 | INR 0.00 |
+| **FINEORG** | Fine Organic Industries Limited | 95/100 | `BUY` | INR 7624.50 | INR 7054.79 | INR 9048.79 | 1:2.5 | 0 | INR 0.00 |
+| **PHOENIXLTD** | The Phoenix Mills Limited | 95/100 | `WAIT` | INR 2385.00 | INR 2237.97 | INR 2752.57 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **HINDUNILVR** | 100/100 | INR 2144.50 | INR 2123.60 | INR 2196.70 | 1:2.0 |
-| **NESTLEIND** | 100/100 | INR 1288.10 | INR 1274.70 | INR 1321.55 | 1:2.0 |
-| **BIOCON** | 100/100 | INR 429.90 | INR 423.70 | INR 445.45 | 1:2.0 |
-| **POLYMED** | 100/100 | INR 1988.50 | INR 1933.80 | INR 2125.30 | 1:2.0 |
-| **TATACOMM** | 100/100 | INR 1727.90 | INR 1693.80 | INR 1813.15 | 1:2.0 |
+| **JSWSTEEL** | 100/100 | INR 1312.00 | INR 1302.30 | INR 1336.30 | 1:2.0 |
+| **KEI** | 100/100 | INR 3541.10 | INR 3460.10 | INR 3743.60 | 1:2.0 |
+| **DEEPAKNTR** | 100/100 | INR 1585.00 | INR 1556.25 | INR 1656.85 | 1:2.0 |
+| **SOLARINDS** | 100/100 | INR 19795.00 | INR 19592.50 | INR 20301.25 | 1:2.0 |
+| **HAPPSTMNDS** | 100/100 | INR 281.30 | INR 278.70 | INR 287.80 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
