@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-29***
+*Generated on: **2026-12-30***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **TENNIND** | TENNIND | 98/100 | `BUY` | INR 523.20 | INR 479.16 | INR 633.31 | 1:2.5 | 0 | INR 0.00 |
-| **METROPOLIS** | Metropolis Healthcare Limited | 98/100 | `WAIT` | INR 662.05 | INR 619.53 | INR 768.35 | 1:2.5 | 0 | INR 0.00 |
-| **VINATIORGA** | Vinati Organics Limited | 98/100 | `BUY` | INR 1233.80 | INR 1150.51 | INR 1442.01 | 1:2.5 | 0 | INR 0.00 |
-| **FINEORG** | Fine Organic Industries Limited | 95/100 | `BUY` | INR 7624.50 | INR 7054.79 | INR 9048.79 | 1:2.5 | 0 | INR 0.00 |
-| **PHOENIXLTD** | The Phoenix Mills Limited | 95/100 | `WAIT` | INR 2385.00 | INR 2237.97 | INR 2752.57 | 1:2.5 | 0 | INR 0.00 |
+| **FORTIS** | Fortis Healthcare Limited | 98/100 | `WAIT` | INR 920.95 | INR 876.71 | INR 1031.54 | 1:2.5 | 0 | INR 0.00 |
+| **PHOENIXLTD** | The Phoenix Mills Limited | 98/100 | `WAIT` | INR 2362.90 | INR 2219.87 | INR 2720.47 | 1:2.5 | 0 | INR 0.00 |
+| **METROPOLIS** | Metropolis Healthcare Limited | 98/100 | `WAIT` | INR 667.10 | INR 623.01 | INR 777.33 | 1:2.5 | 0 | INR 0.00 |
+| **EMAMILTD** | Emami Limited | 98/100 | `BUY` | INR 432.80 | INR 409.43 | INR 491.23 | 1:2.5 | 0 | INR 0.00 |
+| **ENDURANCE** | Endurance Technologies Limited | 95/100 | `WAIT` | INR 3070.60 | INR 2819.47 | INR 3698.42 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **JSWSTEEL** | 100/100 | INR 1312.00 | INR 1302.30 | INR 1336.30 | 1:2.0 |
-| **KEI** | 100/100 | INR 3541.10 | INR 3460.10 | INR 3743.60 | 1:2.0 |
-| **DEEPAKNTR** | 100/100 | INR 1585.00 | INR 1556.25 | INR 1656.85 | 1:2.0 |
-| **SOLARINDS** | 100/100 | INR 19795.00 | INR 19592.50 | INR 20301.25 | 1:2.0 |
-| **HAPPSTMNDS** | 100/100 | INR 281.30 | INR 278.70 | INR 287.80 | 1:2.0 |
+| **SUNPHARMA** | 100/100 | INR 2167.00 | INR 2152.50 | INR 2203.25 | 1:2.0 |
+| **TECHM** | 100/100 | INR 912.20 | INR 892.85 | INR 960.60 | 1:2.0 |
+| **COFORGE** | 100/100 | INR 2289.00 | INR 2233.90 | INR 2426.70 | 1:2.0 |
+| **MANKIND** | 100/100 | INR 2852.00 | INR 2830.30 | INR 2906.25 | 1:2.0 |
+| **BIOCON** | 100/100 | INR 436.50 | INR 429.65 | INR 453.65 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**

@@ -1,51 +1,15 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "market_regime": "STATE 1: Macro Bullish",
   "swing_recommendations": [
     {
-      "symbol": "TENNIND",
-      "name": "TENNIND",
-      "close": 523.2000122070312,
-      "score": 98,
-      "signal": "BUY",
-      "stop_loss": 479.15714372907365,
-      "target": 633.3071834019253,
-      "qty": 0,
-      "allocation": 0.0,
-      "rr_ratio": "1:2.5"
-    },
-    {
-      "symbol": "METROPOLIS",
-      "name": "Metropolis Healthcare Limited",
-      "close": 662.0499877929688,
+      "symbol": "FORTIS",
+      "name": "Fortis Healthcare Limited",
+      "close": 920.9500122070312,
       "score": 98,
       "signal": "WAIT",
-      "stop_loss": 619.5285557338169,
-      "target": 768.3535679408482,
-      "qty": 0,
-      "allocation": 0.0,
-      "rr_ratio": "1:2.5"
-    },
-    {
-      "symbol": "VINATIORGA",
-      "name": "Vinati Organics Limited",
-      "close": 1233.800048828125,
-      "score": 98,
-      "signal": "BUY",
-      "stop_loss": 1150.5143345424108,
-      "target": 1442.0143345424108,
-      "qty": 0,
-      "allocation": 0.0,
-      "rr_ratio": "1:2.5"
-    },
-    {
-      "symbol": "FINEORG",
-      "name": "Fine Organic Industries Limited",
-      "close": 7624.5,
-      "score": 95,
-      "signal": "BUY",
-      "stop_loss": 7054.785714285715,
-      "target": 9048.785714285714,
+      "stop_loss": 876.7142769949777,
+      "target": 1031.539350237165,
       "qty": 0,
       "allocation": 0.0,
       "rr_ratio": "1:2.5"
@@ -53,11 +17,47 @@
     {
       "symbol": "PHOENIXLTD",
       "name": "The Phoenix Mills Limited",
-      "close": 2385.0,
+      "close": 2362.89990234375,
+      "score": 98,
+      "signal": "WAIT",
+      "stop_loss": 2219.8713030133927,
+      "target": 2720.4714006696427,
+      "qty": 0,
+      "allocation": 0.0,
+      "rr_ratio": "1:2.5"
+    },
+    {
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare Limited",
+      "close": 667.0999755859375,
+      "score": 98,
+      "signal": "WAIT",
+      "stop_loss": 623.0071149553571,
+      "target": 777.3321271623884,
+      "qty": 0,
+      "allocation": 0.0,
+      "rr_ratio": "1:2.5"
+    },
+    {
+      "symbol": "EMAMILTD",
+      "name": "Emami Limited",
+      "close": 432.79998779296875,
+      "score": 98,
+      "signal": "BUY",
+      "stop_loss": 409.42855398995533,
+      "target": 491.2285723005022,
+      "qty": 0,
+      "allocation": 0.0,
+      "rr_ratio": "1:2.5"
+    },
+    {
+      "symbol": "ENDURANCE",
+      "name": "Endurance Technologies Limited",
+      "close": 3070.60009765625,
       "score": 95,
       "signal": "WAIT",
-      "stop_loss": 2237.9714006696427,
-      "target": 2752.5714983258927,
+      "stop_loss": 2819.4715401785716,
+      "target": 3698.4214913504466,
       "qty": 0,
       "allocation": 0.0,
       "rr_ratio": "1:2.5"
@@ -65,43 +65,43 @@
   ],
   "intraday_recommendations": [
     {
-      "symbol": "JSWSTEEL",
+      "symbol": "SUNPHARMA",
       "score": 100,
-      "entry": 1312.0,
-      "stop_loss": 1302.3,
-      "target": 1336.3,
+      "entry": 2167.0,
+      "stop_loss": 2152.5,
+      "target": 2203.25,
       "rr_ratio": "1:2.0"
     },
     {
-      "symbol": "KEI",
+      "symbol": "TECHM",
       "score": 100,
-      "entry": 3541.1,
-      "stop_loss": 3460.1,
-      "target": 3743.6,
+      "entry": 912.2,
+      "stop_loss": 892.85,
+      "target": 960.6,
       "rr_ratio": "1:2.0"
     },
     {
-      "symbol": "DEEPAKNTR",
+      "symbol": "COFORGE",
       "score": 100,
-      "entry": 1585.0,
-      "stop_loss": 1556.25,
-      "target": 1656.85,
+      "entry": 2289.0,
+      "stop_loss": 2233.9,
+      "target": 2426.7,
       "rr_ratio": "1:2.0"
     },
     {
-      "symbol": "SOLARINDS",
+      "symbol": "MANKIND",
       "score": 100,
-      "entry": 19795.0,
-      "stop_loss": 19592.5,
-      "target": 20301.25,
+      "entry": 2852.0,
+      "stop_loss": 2830.3,
+      "target": 2906.25,
       "rr_ratio": "1:2.0"
     },
     {
-      "symbol": "HAPPSTMNDS",
+      "symbol": "BIOCON",
       "score": 100,
-      "entry": 281.3,
-      "stop_loss": 278.7,
-      "target": 287.8,
+      "entry": 436.5,
+      "stop_loss": 429.65,
+      "target": 453.65,
       "rr_ratio": "1:2.0"
     }
   ]
