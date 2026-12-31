@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-30***
+*Generated on: **2026-12-31***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **FORTIS** | Fortis Healthcare Limited | 98/100 | `WAIT` | INR 920.95 | INR 876.71 | INR 1031.54 | 1:2.5 | 0 | INR 0.00 |
-| **PHOENIXLTD** | The Phoenix Mills Limited | 98/100 | `WAIT` | INR 2362.90 | INR 2219.87 | INR 2720.47 | 1:2.5 | 0 | INR 0.00 |
-| **METROPOLIS** | Metropolis Healthcare Limited | 98/100 | `WAIT` | INR 667.10 | INR 623.01 | INR 777.33 | 1:2.5 | 0 | INR 0.00 |
-| **EMAMILTD** | Emami Limited | 98/100 | `BUY` | INR 432.80 | INR 409.43 | INR 491.23 | 1:2.5 | 0 | INR 0.00 |
-| **ENDURANCE** | Endurance Technologies Limited | 95/100 | `WAIT` | INR 3070.60 | INR 2819.47 | INR 3698.42 | 1:2.5 | 0 | INR 0.00 |
+| **SONACOMS** | Sona BLW Precision Forgings Limited | 98/100 | `BUY` | INR 1034.00 | INR 982.26 | INR 1163.34 | 1:2.5 | 0 | INR 0.00 |
+| **CPPLUS** | CPPLUS | 98/100 | `BUY` | INR 4720.50 | INR 4357.76 | INR 5627.36 | 1:2.5 | 0 | INR 0.00 |
+| **AETHER** | Aether Industries Limited | 98/100 | `BUY` | INR 2150.00 | INR 2001.91 | INR 2520.21 | 1:2.5 | 0 | INR 0.00 |
+| **EMAMILTD** | Emami Limited | 98/100 | `BUY` | INR 431.90 | INR 407.17 | INR 493.72 | 1:2.5 | 0 | INR 0.00 |
+| **DIVISLAB** | Divi's Laboratories Limited | 97/100 | `BUY` | INR 13290.00 | INR 12692.29 | INR 14784.29 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **SUNPHARMA** | 100/100 | INR 2167.00 | INR 2152.50 | INR 2203.25 | 1:2.0 |
-| **TECHM** | 100/100 | INR 912.20 | INR 892.85 | INR 960.60 | 1:2.0 |
-| **COFORGE** | 100/100 | INR 2289.00 | INR 2233.90 | INR 2426.70 | 1:2.0 |
-| **MANKIND** | 100/100 | INR 2852.00 | INR 2830.30 | INR 2906.25 | 1:2.0 |
-| **BIOCON** | 100/100 | INR 436.50 | INR 429.65 | INR 453.65 | 1:2.0 |
+| **HEROMOTOCO** | 100/100 | INR 5343.00 | INR 5286.75 | INR 5483.60 | 1:2.0 |
+| **APOLLOHOSP** | 100/100 | INR 9595.00 | INR 9517.00 | INR 9790.00 | 1:2.0 |
+| **COALINDIA** | 100/100 | INR 385.50 | INR 382.05 | INR 394.10 | 1:2.0 |
+| **BAJAJ-AUTO** | 100/100 | INR 10818.00 | INR 10655.70 | INR 11223.75 | 1:2.0 |
+| **SIEMENS** | 100/100 | INR 3796.00 | INR 3761.25 | INR 3882.85 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
