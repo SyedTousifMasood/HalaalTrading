@@ -1,6 +1,6 @@
 # Daily Trading Recommendations & Scanner Report
 
-*Generated on: **2026-12-31***
+*Generated on: **2027-01-01***
 *Broader Market Regime: **STATE 1: Macro Bullish** (Allocation Cap: **20%**)*
 
 ---
@@ -10,11 +10,11 @@ Swing positions are momentum setups with holding periods ranging from a few days
 
 | Symbol | Company Name | Momentum Score | Signal | Entry Price | Stop Loss | Profit Target | Risk/Reward | Est. Qty | Est. Allocation |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **SONACOMS** | Sona BLW Precision Forgings Limited | 98/100 | `BUY` | INR 1034.00 | INR 982.26 | INR 1163.34 | 1:2.5 | 0 | INR 0.00 |
-| **CPPLUS** | CPPLUS | 98/100 | `BUY` | INR 4720.50 | INR 4357.76 | INR 5627.36 | 1:2.5 | 0 | INR 0.00 |
-| **AETHER** | Aether Industries Limited | 98/100 | `BUY` | INR 2150.00 | INR 2001.91 | INR 2520.21 | 1:2.5 | 0 | INR 0.00 |
-| **EMAMILTD** | Emami Limited | 98/100 | `BUY` | INR 431.90 | INR 407.17 | INR 493.72 | 1:2.5 | 0 | INR 0.00 |
-| **DIVISLAB** | Divi's Laboratories Limited | 97/100 | `BUY` | INR 13290.00 | INR 12692.29 | INR 14784.29 | 1:2.5 | 0 | INR 0.00 |
+| **EXIDEIND** | Exide Industries Limited | 98/100 | `WAIT` | INR 408.55 | INR 384.33 | INR 469.10 | 1:2.5 | 0 | INR 0.00 |
+| **MANKIND** | Mankind Pharma Limited | 95/100 | `WAIT` | INR 2846.50 | INR 2721.93 | INR 3157.93 | 1:2.5 | 0 | INR 0.00 |
+| **ACI** | Archean Chemical Industries Limited | 95/100 | `WAIT` | INR 548.10 | INR 497.92 | INR 673.55 | 1:2.5 | 0 | INR 0.00 |
+| **EICHERMOT** | Eicher Motors Limited | 95/100 | `WAIT` | INR 8485.50 | INR 8161.43 | INR 9295.68 | 1:2.5 | 0 | INR 0.00 |
+| **CEMPRO** | Cemindia Projects Limited | 95/100 | `BUY` | INR 1355.60 | INR 1241.26 | INR 1641.46 | 1:2.5 | 0 | INR 0.00 |
 
 ---
 
@@ -23,11 +23,11 @@ Intraday positions are breakout setups that must be closed before 3:15 PM IST.
 
 | Symbol | Composite Score | Target Entry | Stop Loss | Profit Target | Risk/Reward |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **HEROMOTOCO** | 100/100 | INR 5343.00 | INR 5286.75 | INR 5483.60 | 1:2.0 |
-| **APOLLOHOSP** | 100/100 | INR 9595.00 | INR 9517.00 | INR 9790.00 | 1:2.0 |
-| **COALINDIA** | 100/100 | INR 385.50 | INR 382.05 | INR 394.10 | 1:2.0 |
-| **BAJAJ-AUTO** | 100/100 | INR 10818.00 | INR 10655.70 | INR 11223.75 | 1:2.0 |
-| **SIEMENS** | 100/100 | INR 3796.00 | INR 3761.25 | INR 3882.85 | 1:2.0 |
+| **HINDUNILVR** | 100/100 | INR 2134.90 | INR 2115.35 | INR 2183.75 | 1:2.0 |
+| **NESTLEIND** | 100/100 | INR 1309.80 | INR 1298.70 | INR 1337.55 | 1:2.0 |
+| **APOLLOHOSP** | 100/100 | INR 9619.50 | INR 9548.10 | INR 9798.00 | 1:2.0 |
+| **TRENT** | 100/100 | INR 3428.00 | INR 3347.70 | INR 3628.70 | 1:2.0 |
+| **BOSCHLTD** | 100/100 | INR 2880.00 | INR 2835.20 | INR 2992.05 | 1:2.0 |
 
 > [Slim Important]
 > **AAOIFI Shariah Compliance Rules for Intraday Trading:**
